@@ -13,7 +13,7 @@ Docker for Macを立ち上げる。
 ※「env」フォルダが必要です。別途お渡しします。
 
     $ docker-compose build --no-cache
-    $ docker-compose up -d db
+    $ docker-compose up -d
     $ docker-compose run web python manage.py migrate
     $ docker-compose run web python manage.py createsuperuser
        # ↑管理者ユーザーを作成（対話式）
