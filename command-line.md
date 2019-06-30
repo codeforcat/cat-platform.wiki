@@ -40,3 +40,7 @@ Docker for Macを立ち上げる。
 
 * http://0.0.0.0:8000/  <- インターフェース画面
 * http://0.0.0.0:8000/api/v1/  <- DjangoのAPI
+
+## Dockerで立ち上がっているコンテナに入る
+
+    docker-compose exec web bash
