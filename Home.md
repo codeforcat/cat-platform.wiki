@@ -1,1 +1,1 @@
-* [開発環境の立ち上げ](https://github.com/kaizumaki/create-dialogue-django/wiki/command-line)
+* [開発環境の立ち上げ](https://github.com/codeforcat/cat-platform/wiki/command-line)
